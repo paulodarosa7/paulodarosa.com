@@ -282,3 +282,6 @@ body{font-size:16px;line-height:1.75}
 .hero-role strong{font-weight:650;color:var(--green)}
 .role-break{display:none}
 @media(max-width:600px){.hero-role{font-size:10px;letter-spacing:.08em;gap:12px}.role-break{display:initial}}
+
+.smartbr-project .featured-copy h3{font-size:clamp(32px,3.5vw,52px);line-height:1.08;letter-spacing:-.045em;margin-block:24px 20px;max-width:16ch;text-wrap:balance}
+@media(max-width:720px){.smartbr-project .featured-copy h3{font-size:clamp(30px,8.2vw,40px);margin-block:20px 16px}}
